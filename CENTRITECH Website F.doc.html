@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CENTRITECH | iGaming Aggregator for Betting Operators</title>
+<meta name="claude:search" content="Website for CENTRITECH, an iGaming aggregator giving betting operators access to slots and crash games from studios such as Pragmatic Play, Tada Gaming and Spribe through one integration. Shows featured games, specifications, a live demo link and WhatsApp contact. Dark navy and teal design, similar to a casino content provider site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f4f7fb;--panel:#fff;--line:#dbe3ef;--text:#0d1530;--muted:#55618a;--teal:#0fbf9a;--tealtext:#04201a;--yel:#a8740a;--chip:#eef3fa;--head:rgba(244,247,251,.92);--glow:rgba(15,191,154,.12);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0f1e;--panel:#101830;--line:#1c2747;--text:#f2f5ff;--muted:#9aa3c7;--teal:#1de9b6;--tealtext:#0a0f1e;--yel:#f5b942;--chip:#17213f;--head:rgba(10,15,30,.92);--glow:rgba(29,233,182,.10)}}
+:root[data-theme="dark"]{--bg:#0a0f1e;--panel:#101830;--line:#1c2747;--text:#f2f5ff;--muted:#9aa3c7;--teal:#1de9b6;--tealtext:#0a0f1e;--yel:#f5b942;--chip:#17213f;--head:rgba(10,15,30,.92);--glow:rgba(29,233,182,.10)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--head)}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--head);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.16em}
+.logo b{color:var(--teal)}
+nav{display:flex;gap:18px;font-size:.9rem;color:var(--muted)}
+nav a{text-decoration:none}
+@media (max-width:640px){nav{display:none}}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:10px;background:var(--teal);color:var(--tealtext);border:1px solid var(--teal)}
+.btn.ghost{background:transparent;color:var(--text);border-color:var(--line)}
+.btn.sm{padding:8px 14px;font-size:.9rem}
+.hero{padding:56px 0 40px;background:radial-gradient(600px 300px at 85% 0%,var(--glow),transparent)}
+.eyebrow{color:var(--yel);font-weight:700;letter-spacing:.22em;font-size:.78rem;margin:0 0 14px}
+h1{font-size:clamp(2rem,6.5vw,3.6rem);line-height:1.08;margin:0 0 16px;letter-spacing:-.02em}
+h1 span{color:var(--teal)}
+.lead{color:var(--muted);font-size:1.08rem;max-width:620px;margin:0 0 24px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:36px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;font-weight:600;font-size:.95rem}
+.stat small{display:block;color:var(--muted);font-weight:400;margin-top:2px}
+section{padding:44px 0}
+h2{font-size:1.7rem;margin:0 0 6px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 24px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card i{display:block;width:30px;height:4px;border-radius:2px;background:var(--teal);margin-bottom:14px}
+.card:nth-child(2) i{background:var(--yel)}
+.card h3{margin:0 0 6px;font-size:1.1rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.studio{color:var(--teal);font-weight:700;letter-spacing:.1em;font-size:.78rem;margin:22px 0 10px}
+.studio:first-of-type{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.9rem}
+.note{color:var(--muted);font-size:.9rem;margin:20px 0 0}
+.tbl{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;min-width:420px}
+td{padding:14px 18px;border-top:1px solid var(--line);vertical-align:top}
+tr:first-child td{border-top:0}
+td:first-child{color:var(--muted);width:32%}
+td:last-child{font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;counter-reset:s}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;counter-increment:s}
+.step::before{content:counter(s);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--teal);color:var(--tealtext);font-weight:800;margin-bottom:10px}
+.step h3{margin:0 0 4px;font-size:1.05rem}
+.step p{margin:0;color:var(--muted);font-size:.95rem}
+.band{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:34px 22px;text-align:center}
+.band h2{margin-bottom:8px}
+.band .cta{justify-content:center;margin-top:18px}
+.wa{display:block;margin-top:14px;color:var(--muted)}
+.wa a{color:var(--text);font-weight:700;font-size:1.1rem}
+footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--muted);font-size:.85rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#top" aria-label="CENTRITECH home"><svg width="34" height="34" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="17" stroke="#1de9b6" stroke-width="3"/><circle cx="20" cy="20" r="10" stroke="#14584c" stroke-width="1"/><path d="M8 28C18 27 28 20 33 8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="34" cy="7" r="2.8" fill="#f5b942"/></svg><span>CENTRI<b>TECH</b></span></a>
+<nav><a href="#offer">What we offer</a><a href="#games">Games</a><a href="#specs">Specs</a><a href="#contact">Contact</a></nav>
+<a class="btn sm" href="https://wa.me/447735394081" target="_blank" rel="noopener">WhatsApp us</a>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<p class="eyebrow">iGAMING AGGREGATOR</p>
+<h1>Slots &amp; crash games for <span>betting operators.</span></h1>
+<p class="lead">Access slots and crash games from leading studios through one integration. CENTRITECH works as an aggregator through its agreement with Gold Palace.</p>
+<div class="cta"><a class="btn" href="https://www.goldslotpalase.com/" target="_blank" rel="noopener">Open the live demo</a><a class="btn ghost" href="https://wa.me/447735394081" target="_blank" rel="noopener">WhatsApp us</a></div>
+<div class="stats">
+<div class="stat">Desktop &amp; mobile<small>Every game, every device</small></div>
+<div class="stat">Multi-language<small>Support for many languages</small></div>
+<div class="stat">Lab-tested content<small>Certified studio games</small></div>
+<div class="stat">One integration<small>Many studios, one connection</small></div>
+</div>
+</div></div>
+
+<section id="offer"><div class="wrap">
+<h2>What we offer</h2>
+<p class="sub">Content that operators can plug in and start earning from.</p>
+<div class="cards">
+<div class="card"><i></i><h3>Crash games</h3><p>Fast rounds with a rising multiplier. Players decide when to cash out.</p></div>
+<div class="card"><i></i><h3>Slots</h3><p>Classic reels and modern features to fill your casino lobby.</p></div>
+<div class="card"><i></i><h3>Built to integrate</h3><p>One aggregator connection to several studios, so you can go live without a rebuild.</p></div>
+</div>
+</div></section>
+
+<section id="games"><div class="wrap">
+<h2>Featured games</h2>
+<p class="sub">A selection from the catalogue. Browse everything in the live demo.</p>
+<div class="studio">PRAGMATIC PLAY · SLOTS</div>
+<div class="chips"><span class="chip">Sweet Bonanza</span><span class="chip">Sugar Rush</span><span class="chip">Gates of Olympus</span><span class="chip">Starlight Princess</span><span class="chip">Big Bass Bonanza</span><span class="chip">Big Bass Splash</span><span class="chip">Wolf Gold</span><span class="chip">Hot Fiesta</span><span class="chip">The Dog House Megaways</span><span class="chip">Wild West Gold Megaways</span><span class="chip">Buffalo King Megaways</span><span class="chip">Great Rhino Megaways</span><span class="chip">Madame Destiny Megaways</span><span class="chip">Power of Thor Megaways</span></div>
+<div class="studio">SPRIBE · CRASH</div>
+<div class="chips"><span class="chip">Aviator</span></div>
+<div class="studio">MORE CRASH AND AVIATION-STYLE GAMES</div>
+<div class="chips"><span class="chip">AviaBET</span><span class="chip">Aviatrix</span></div>
+<div class="studio">TADA GAMING</div>
+<p class="note" style="margin-top:0">Full range available in the live demo.</p>
+<p class="note"><a href="https://www.goldslotpalase.com/" target="_blank" rel="noopener">Browse every game in the live demo →</a></p>
+</div></section>
+
+<section id="specs"><div class="wrap">
+<h2>Specifications</h2>
+<p class="sub">What operators need to know.</p>
+<div class="tbl"><table>
+<tr><td>Game types</td><td>Slots and crash games</td></tr>
+<tr><td>Devices</td><td>Desktop and mobile</td></tr>
+<tr><td>Languages</td><td>Multi-language support</td></tr>
+<tr><td>Bet limits</td><td>Minimum and maximum bets set per operator</td></tr>
+<tr><td>RTP</td><td>Configurable by CENTRITECH within studio-approved options</td></tr>
+<tr><td>Certification</td><td>Certified, lab-tested studio content</td></tr>
+<tr><td>Integration</td><td>Single aggregator integration</td></tr>
+<tr><td>Demo</td><td>Live demo available</td></tr>
+</table></div>
+</div></section>
+
+<section id="how"><div class="wrap">
+<h2>How it works</h2>
+<p class="sub">Three steps from first message to launch.</p>
+<div class="steps">
+<div class="step"><h3>Message us</h3><p>Tell us about your platform on WhatsApp.</p></div>
+<div class="step"><h3>Try the demo</h3><p>Explore the games in our live demo.</p></div>
+<div class="step"><h3>Integrate and launch</h3><p>Connect once and add games to your lobby. Commercial terms (revenue share or fixed fee) are agreed with each operator.</p></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="band">
+<h2>Ready to add games to your platform?</h2>
+<p class="sub" style="margin:0">Request a demo or ask about terms. We reply on WhatsApp.</p>
+<div class="cta"><a class="btn" href="https://wa.me/447735394081" target="_blank" rel="noopener">WhatsApp us</a><a class="btn ghost" href="https://www.goldslotpalase.com/" target="_blank" rel="noopener">Open the live demo</a></div>
+<span class="wa">WhatsApp <a href="https://wa.me/447735394081" target="_blank" rel="noopener">+44 7735 394081</a></span>
+</div></div></section>
+</main>
+
+<footer><div class="wrap"><span>© CENTRITECH</span><span>Games supplied to licensed operators only. 18+ Play responsibly.</span></div></footer>
+</body>
+</html>
